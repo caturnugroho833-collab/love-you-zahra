@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>happy birthday sayang 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ========================= */
+/* BASIC */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:#0f0f0f;
+    color:white;
+    text-align:center;
+}
+
+/* ========================= */
+/* BACKGROUND GLOW */
+/* ========================= */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top,#ff4d8d22,transparent 40%),
+    radial-gradient(circle at bottom,#9d4edd22,transparent 40%);
+    z-index:-3;
+}
+
+/* ========================= */
+/* CINEMATIC OPENING */
+/* ========================= */
+
+#cinematicOpening{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+    url('foto1.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+
+    animation:zoomBg 10s ease forwards;
+}
+
+@keyframes zoomBg{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.1);
+    }
+
+}
+
+.cinematic-content{
+    animation:fadeUp 2s ease;
+    padding:20px;
+}
+
+.cinematic-content h1{
+    font-size:55px;
+
+    text-shadow:
+    0 0 15px rgba(255,255,255,0.5),
+    0 0 35px rgba(255,77,141,0.7);
+}
+
+.cinematic-content p{
+    margin-top:18px;
+    color:#dddddd;
+}
+
+.enterBtn{
+    margin-top:40px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:#ff4d8d;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+
+    box-shadow:
+    0 0 20px rgba(255,77,141,0.6);
+}
+
+.enterBtn:hover{
+    transform:scale(1.08);
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ========================= */
+/* CAKE SCREEN */
+/* ========================= */
+
+#cakeScreen{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:#0f0f0f;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:9998;
+}
+
+.cake{
+    position:relative;
+    margin-top:40px;
+}
+
+.cake-body{
+    width:230px;
+    height:120px;
+    background:#ff4d8d;
+    border-radius:20px;
+
+    box-shadow:
+    0 0 25px rgba(255,77,141,0.5);
+}
+
+.candle{
+    position:absolute;
+    width:18px;
+    height:70px;
+    background:white;
+    top:-65px;
+    left:105px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.flame{
+    position:absolute;
+    width:22px;
+    height:22px;
+    background:gold;
+    border-radius:50%;
+    top:-18px;
+    left:-2px;
+
+    animation:flicker 0.5s infinite alternate;
+
+    box-shadow:
+    0 0 20px orange;
+}
+
+@keyframes flicker{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.15);
+    }
+
+}
+
+#cakeText{
+    margin-top:30px;
+    color:#d8d8d8;
+}
+
+/* ========================= */
+/* LOVE GAME */
+/* ========================= */
+
+#gameScreen{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:#0f0f0f;
+    display:none;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:9997;
+}
+
+.hidden-hearts{
+    position:relative;
+    width:320px;
+    height:220px;
+    margin-top:35px;
+}
+
+.heart{
+    position:absolute;
+    font-size:45px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.heart:hover{
+    transform:scale(1.2);
+}
+
+#message{
+    margin-top:30px;
+    color:#ffb3cc;
+}
+
+/* ========================= */
+/* QUESTION */
+/* ========================= */
+
+#questionBox{
+    display:none;
+    margin-top:30px;
+}
+
+#questionBox input{
+    margin-top:15px;
+    padding:13px 20px;
+    width:250px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+    text-align:center;
+}
+
+button{
+    margin-top:20px;
+    padding:13px 30px;
+    border:none;
+    border-radius:30px;
+    background:#ff4d8d;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* ========================= */
+/* MAIN WEBSITE */
+/* ========================= */
+
+#mainContent{
+    display:none;
+    animation:fade 2s ease;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+.container{
+    padding:50px 20px;
+}
+
+h2{
+    margin-top:70px;
+    font-size:52px;
+}
+
+/* ========================= */
+/* TYPING */
+/* ========================= */
+
+#typing{
+    max-width:850px;
+    margin:auto;
+    margin-top:40px;
+    line-height:2;
+    font-size:18px;
+    color:#e5e5e5;
+    white-space:pre-line;
+    min-height:420px;
+}
+
+/* ========================= */
+/* GALLERY */
+/* ========================= */
+
+.gallery{
+    margin-top:70px;
+}
+
+.gallery img{
+    width:240px;
+    height:320px;
+    object-fit:cover;
+    border-radius:25px;
+    margin:12px;
+    transition:0.4s;
+
+    box-shadow:
+    0 0 25px rgba(255,255,255,0.08);
+}
+
+.gallery img:hover{
+    transform:translateY(-10px);
+}
+
+/* ========================= */
+/* VIDEO */
+/* ========================= */
+
+video{
+    width:340px;
+    margin-top:50px;
+    border-radius:25px;
+
+    box-shadow:
+    0 0 25px rgba(255,255,255,0.08);
+}
+
+/* ========================= */
+/* LAST TEXT */
+/* ========================= */
+
+.last{
+    margin-top:90px;
+    margin-bottom:80px;
+    font-size:25px;
+}
+
+/* ========================= */
+/* FLOATING LOVE */
+/* ========================= */
+
+.hearts span{
+    position:fixed;
+    color:#ff4d8d;
+    font-size:24px;
+    top:-10%;
+    animation:loveFall linear infinite;
+    opacity:0.8;
+
+    text-shadow:
+    0 0 10px #ff4d8d;
+}
+
+@keyframes loveFall{
+
+    0%{
+        transform:translateY(-10vh);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+
+}
+
+/* ========================= */
+/* ROTATING LOVE */
+/* ========================= */
+
+.rotating-love{
+    position:fixed;
+    top:50%;
+    left:50%;
+    width:320px;
+    height:320px;
+    transform:translate(-50%,-50%);
+    animation:spinLove 15s linear infinite;
+    pointer-events:none;
+    z-index:0;
+}
+
+.rotating-love span{
+    position:absolute;
+    left:50%;
+    top:50%;
+    font-size:28px;
+    color:#ff4d8d;
+
+    text-shadow:
+    0 0 15px #ff4d8d,
+    0 0 30px #ff4d8d;
+}
+
+@keyframes spinLove{
+
+    from{
+        transform:
+        translate(-50%,-50%)
+        rotate(0deg);
+    }
+
+    to{
+        transform:
+        translate(-50%,-50%)
+        rotate(360deg);
+    }
+
+}
+
+.rotating-love span:nth-child(1){
+    transform:translate(-50%,-140px);
+}
+
+.rotating-love span:nth-child(2){
+    transform:translate(100px,-90px);
+}
+
+.rotating-love span:nth-child(3){
+    transform:translate(140px,0px);
+}
+
+.rotating-love span:nth-child(4){
+    transform:translate(100px,90px);
+}
+
+.rotating-love span:nth-child(5){
+    transform:translate(-50%,140px);
+}
+
+.rotating-love span:nth-child(6){
+    transform:translate(-180px,90px);
+}
+
+.rotating-love span:nth-child(7){
+    transform:translate(-220px,0px);
+}
+
+.rotating-love span:nth-child(8){
+    transform:translate(-180px,-90px);
+}
+
+/* ========================= */
+/* FIREWORKS */
+/* ========================= */
+
+.fireworks{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:-1;
+}
+
+.firework{
+    position:absolute;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    animation:explode 2s ease-out infinite;
+}
+
+.firework:nth-child(1){
+    top:20%;
+    left:25%;
+    background:#ff4d8d;
+
+    box-shadow:
+    0 0 20px #ff4d8d,
+    0 0 40px #ff4d8d;
+
+    animation-delay:0s;
+}
+
+.firework:nth-child(2){
+    top:35%;
+    left:70%;
+    background:#ffd166;
+
+    box-shadow:
+    0 0 20px #ffd166,
+    0 0 40px #ffd166;
+
+    animation-delay:1s;
+}
+
+.firework:nth-child(3){
+    top:70%;
+    left:45%;
+    background:#9d4edd;
+
+    box-shadow:
+    0 0 20px #9d4edd,
+    0 0 40px #9d4edd;
+
+    animation-delay:2s;
+}
+
+.firework:nth-child(4){
+    top:55%;
+    left:80%;
+    background:#4cc9f0;
+
+    box-shadow:
+    0 0 20px #4cc9f0,
+    0 0 40px #4cc9f0;
+
+    animation-delay:3s;
+}
+
+@keyframes explode{
+
+    0%{
+        transform:scale(0);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(18);
+        opacity:0;
+    }
+
+}
+/* ========================= */
+/* LOVE MUTER DI BELAKANG TEKS */
+/* ========================= */
+
+.text-love{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:500px;
+    height:500px;
+
+    transform:
+    translate(-50%,-50%);
+
+    animation:
+    spinTextLove 18s linear infinite;
+
+    z-index:-1;
+
+    pointer-events:none;
+}
+
+.text-love span{
+    position:absolute;
+    left:50%;
+    top:50%;
+
+    font-size:32px;
+    color:#ff4d8d;
+
+    opacity:0.45;
+
+    text-shadow:
+    0 0 12px #ff4d8d,
+    0 0 25px #ff4d8d,
+    0 0 50px #ff4d8d;
+}
+
+@keyframes spinTextLove{
+
+    from{
+        transform:
+        translate(-50%,-50%)
+        rotate(0deg);
+    }
+
+    to{
+        transform:
+        translate(-50%,-50%)
+        rotate(360deg);
+    }
+
+}
+
+/* posisi love */
+
+.text-love span:nth-child(1){
+    transform:translate(-50%,-220px);
+}
+
+.text-love span:nth-child(2){
+    transform:translate(120px,-180px);
+}
+
+.text-love span:nth-child(3){
+    transform:translate(220px,-50px);
+}
+
+.text-love span:nth-child(4){
+    transform:translate(180px,120px);
+}
+
+.text-love span:nth-child(5){
+    transform:translate(-50%,220px);
+}
+
+.text-love span:nth-child(6){
+    transform:translate(-250px,120px);
+}
+
+.text-love span:nth-child(7){
+    transform:translate(-320px,-50px);
+}
+
+.text-love span:nth-child(8){
+    transform:translate(-250px,-180px);
+}
+/* ========================= */
+/* COUNTDOWN SCREEN */
+/* ========================= */
+
+#countdownScreen{
+    position:fixed;
+    width:100%;
+    height:100vh;
+
+    background:
+    radial-gradient(circle,#1a1a1a,#0a0a0a);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    z-index:10000;
+
+    overflow:hidden;
+}
+
+#countNumber{
+    font-size:130px;
+    font-weight:600;
+
+    color:white;
+
+    text-shadow:
+    0 0 20px #ff4d8d,
+    0 0 50px #ff4d8d,
+    0 0 90px #ff4d8d;
+
+    animation:pulse 1s infinite;
+}
+
+#countText{
+    margin-top:20px;
+    color:#d8d8d8;
+    letter-spacing:2px;
+}
+
+@keyframes pulse{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.1);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+/* ========================= */
+/* CONFETTI REALISTIS */
+/* ========================= */
+
+.confetti-container{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:999;
+}
+
+.confetti{
+    position:absolute;
+    width:12px;
+    height:24px;
+    opacity:0.8;
+
+    animation:
+    confettiFall linear infinite;
+}
+
+/* warna & posisi */
+
+.confetti:nth-child(1){
+    left:5%;
+    background:#ff4d8d;
+    animation-duration:7s;
+}
+
+.confetti:nth-child(2){
+    left:15%;
+    background:#ffd166;
+    animation-duration:9s;
+}
+
+.confetti:nth-child(3){
+    left:25%;
+    background:#4cc9f0;
+    animation-duration:8s;
+}
+
+.confetti:nth-child(4){
+    left:35%;
+    background:#9d4edd;
+    animation-duration:10s;
+}
+
+.confetti:nth-child(5){
+    left:45%;
+    background:#ff8fab;
+    animation-duration:7s;
+}
+
+.confetti:nth-child(6){
+    left:55%;
+    background:#80ed99;
+    animation-duration:9s;
+}
+
+.confetti:nth-child(7){
+    left:65%;
+    background:#ffd166;
+    animation-duration:8s;
+}
+
+.confetti:nth-child(8){
+    left:75%;
+    background:#ff4d8d;
+    animation-duration:10s;
+}
+
+.confetti:nth-child(9){
+    left:85%;
+    background:#4cc9f0;
+    animation-duration:7s;
+}
+
+.confetti:nth-child(10){
+    left:95%;
+    background:#ff8fab;
+    animation-duration:9s;
+}
+
+@keyframes confettiFall{
+
+    0%{
+        transform:
+        translateY(-10vh)
+        rotate(0deg);
+
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    100%{
+        transform:
+        translateY(110vh)
+        rotate(720deg);
+
+        opacity:0;
+    }
+
+}
+</style>
+</head>
+
+<body>
+<!-- ========================= -->
+<!-- CONFETTI -->
+<!-- ========================= -->
+
+<div class="confetti-container">
+
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+    <span class="confetti"></span>
+
+</div>
+<!-- ========================= -->
+<!-- CINEMATIC OPENING -->
+<!-- ========================= -->
+<!-- ========================= -->
+<!-- COUNTDOWN SCREEN -->
+<!-- ========================= -->
+
+<div id="countdownScreen">
+
+    <div id="countNumber">5</div>
+
+    <div id="countText">
+        a little surprise for you 🤍
+    </div>
+
+</div>
+<div id="cinematicOpening">
+
+    <div class="cinematic-content">
+
+        <h1>for my favorite girl 🤍</h1>
+
+        <p>i made this only for you.</p>
+
+        <button class="enterBtn" onclick="openCake()">
+            enter my world ✨
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- CAKE SCREEN -->
+<!-- ========================= -->
+
+<div id="cakeScreen">
+
+    <h1>make a wish first 🤍</h1>
+
+    <div class="cake">
+
+        <div class="candle" onclick="blowCandle()">
+            <div class="flame" id="flame"></div>
+        </div>
+
+        <div class="cake-body"></div>
+
+    </div>
+
+    <p id="cakeText">
+        klik lilinnya buat matiin 🎂
+    </p>
+
+</div>
+
+<!-- ========================= -->
+<!-- LOVE GAME -->
+<!-- ========================= -->
+
+<div id="gameScreen">
+
+    <h1>find the real love 💖</h1>
+
+    <div class="hidden-hearts">
+
+        <div class="heart"
+        style="top:20px; left:40px;"
+        onclick="wrongHeart()">❤</div>
+
+        <div class="heart"
+        style="top:120px; left:220px;"
+        onclick="wrongHeart()">❤</div>
+
+        <div class="heart"
+        style="top:70px; left:130px;"
+        onclick="correctHeart()">💖</div>
+
+    </div>
+
+    <p id="message"></p>
+
+    <!-- question -->
+
+    <div id="questionBox">
+
+        <p>siapa orang paling ganteng di hidup kamu? 😭</p>
+
+        <input type="text"
+        id="answer"
+        placeholder="jawab di sini">
+
+        <br>
+
+        <button onclick="checkAnswer()">
+            open website 🤍
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- MAIN CONTENT -->
+<!-- ========================= -->
+
+<div id="mainContent">
+
+<!-- rotating love -->
+
+<div class="rotating-love">
+
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+
+</div>
+
+<!-- fireworks -->
+
+<div class="fireworks">
+
+    <div class="firework"></div>
+    <div class="firework"></div>
+    <div class="firework"></div>
+    <div class="firework"></div>
+
+</div>
+
+<!-- floating love -->
+
+<div class="hearts">
+
+    <span style="left:5%; animation-duration:7s;">❤</span>
+    <span style="left:15%; animation-duration:10s;">❤</span>
+    <span style="left:25%; animation-duration:8s;">❤</span>
+    <span style="left:40%; animation-duration:12s;">❤</span>
+    <span style="left:55%; animation-duration:9s;">❤</span>
+    <span style="left:70%; animation-duration:11s;">❤</span>
+    <span style="left:85%; animation-duration:7s;">❤</span>
+
+</div>
+
+<div class="container">
+
+<h2>happy birthday sayang 🤍</h2>
+<div class="container">
+
+<!-- LOVE MUTER -->
+
+<div class="text-love">
+
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+    <span>❤</span>
+
+</div>
+
+<p id="typing"></p>
+<p id="typing"></p>
+
+<button onclick="playMusic()">
+    play music 🎵
+</button>
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<!-- gallery -->
+
+<div class="gallery">
+
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+
+</div>
+
+<div class="last">
+    thank you for existing 🤍
+</div>
+
+</div>
+</div>
+
+<script>
+
+/* opening */
+
+function openCake(){
+
+    document.getElementById("cinematicOpening")
+    .style.display = "none";
+
+    document.getElementById("cakeScreen")
+    .style.display = "flex";
+
+}
+
+/* candle */
+
+function blowCandle(){
+
+    document.getElementById("flame")
+    .style.display = "none";
+
+    document.getElementById("cakeText")
+    .innerHTML = "yay lilinnya mati 🎂";
+
+    setTimeout(() => {
+
+        document.getElementById("cakeScreen")
+        .style.display = "none";
+
+        document.getElementById("gameScreen")
+        .style.display = "flex";
+
+    },1500);
+
+}
+
+/* wrong heart */
+
+function wrongHeart(){
+
+    document.getElementById("message")
+    .innerHTML =
+    "yah salah 😭 tapi dimata aku kamu nggak pernah salah kok 🤍";
+
+}
+
+/* correct heart */
+
+function correctHeart(){
+
+    document.getElementById("message")
+    .innerHTML =
+    "yay kamu nemuin love paling tulus 💖";
+
+    document.getElementById("questionBox")
+    .style.display = "block";
+
+}
+
+/* question */
+
+function checkAnswer(){
+
+    let answer =
+    document.getElementById("answer")
+    .value.toLowerCase();
+
+    if(answer === "catur"){
+
+        document.getElementById("gameScreen")
+        .style.display = "none";
+
+        document.getElementById("mainContent")
+        .style.display = "block";
+
+        playMusic();
+
+    } else {
+
+        document.getElementById("message")
+        .innerHTML =
+        "jawabannya salah 😭 tapi aku tetep sayang kok 🤍";
+
+    }
+
+}
+
+/* music */
+
+function playMusic(){
+
+    document.getElementById("music").play();
+
+}
+
+/* typing */
+
+const text = `happy birthday sayang 🤍
+
+hari ini dunia lagi nambah satu umur
+buat seseorang yang paling berarti di hidup aku.
+
+makasih ya,
+karena kamu udah hadir sejauh ini.
+
+aku suka semua tentang kamu,
+cara kamu ketawa,
+cara kamu malu-malu,
+cara kamu banyak ngomong pas chat
+tapi diem pas ketemu 😭
+
+dan jujur,
+itu semua bikin aku makin jatuh cinta.
+
+aku harap di umur kamu yang baru ini,
+semua hal baik dateng satu-satu.
+
+semoga hati kamu tenang,
+langkah kamu dimudahin,
+dan senyum kamu nggak banyak hilang lagi ya.
+
+thank you for staying.
+thank you for existing.
+and thank you for being you 🤍`;
+
+let i = 0;
+
+function typingEffect(){
+
+    if(i < text.length){
+
+        document.getElementById("typing")
+        .innerHTML += text.charAt(i);
+
+        i++;
+
+        setTimeout(typingEffect,35);
+
+    }
+
+}
+
+typingEffect();
+/* ========================= */
+/* COUNTDOWN */
+/* ========================= */
+
+let count = 5;
+
+const counter =
+document.getElementById("countNumber");
+
+const countdown =
+setInterval(() => {
+
+    count--;
+
+    counter.innerHTML = count;
+
+    if(count <= 0){
+
+        clearInterval(countdown);
+
+        counter.innerHTML =
+        "happy birthday 🤍";
+
+        setTimeout(() => {
+
+            document.getElementById("countdownScreen")
+            .style.display = "none";
+
+        },2000);
+
+    }
+
+},1000);
+</script>
+
+</body>
+</html>
